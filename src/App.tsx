@@ -1,4 +1,5 @@
 import { useState } from "react";
+import type{ CSSProperties } from "react";
 
 function App() {
   const [a, setA] = useState("");
@@ -76,33 +77,32 @@ function App() {
   );
 }
 
-const styles = {
+const styles: Record<string, CSSProperties> = {
   container: {
     minHeight: "100vh",
     display: "flex",
     flexDirection: "column",
     justifyContent: "center",
     alignItems: "center",
-    fontFamily: "Arial",
     backgroundColor: "#f4f6f8",
+    fontFamily: "Arial",
   },
   input: {
     padding: "10px",
-    margin: "8px",
-    width: "220px",
     fontSize: "16px",
+    marginBottom: "15px",
+    width: "220px",
   },
-  buttons: {
-    display: "flex",
-    gap: "10px",
-    marginTop: "15px",
-    flexWrap: "wrap",
-    justifyContent: "center",
+  button: {
+    padding: "10px 15px",
+    fontSize: "14px",
+    cursor: "pointer",
   },
   result: {
     marginTop: "20px",
     fontSize: "18px",
-    fontWeight: "bold",
+    textAlign: "center",
+    maxWidth: "500px",
   },
 };
 
